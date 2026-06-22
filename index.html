@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="de"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phantomcity</title>
+  <link rel="icon" type="image/svg+xml" href="img/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="css/css2.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="page">
+    <header class="nav">
+      <div class="brand">
+        <img class="brand-logo" src="img/icon.png" alt="Phantomcity Logo">
+        <div class="brand-text">Phantomcity</div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Startseite</a>
+        <a href="features.html">Team</a>
+        <a href="regelwerk.html">Regelwerk</a>
+        <a href="fraktionsregelwerk.html">Fraktionsregelwerk</a>
+        <a href="streamer-regelwerk.html">Streamer Regelwerk</a>
+      </nav>
+      <a class="btn btn-outline" href="dsc.gg/Phantomcity" target="_blank" rel="noopener">Discord
+        beitreten</a>
+    </header>
+
+    <main class="hero">
+      <div class="hero-content">
+        <div class="tag">
+          <span class="dot"></span>
+          <span>Phantomcityplay Server</span>
+        </div>
+        <h1 class="hero-title"><span class="PhantomCITY">Phantom</span><span class="rp">City</span></h1>
+        <p>
+          Willkommen bei Phantomcity, dem Roleplay Server Nr. 1.
+          Erlebe die geilsten Fights in einer fantastischen Roleplay World voller Überlebenskämpfe,
+          plündernder Abenteurer und packendem Rollenspiel. Unser Server bietet dir eine Vielzahl
+          an Momenten, die dein Spielerlebnis unvergesslich machen.
+        </p>
+        <div class="actions">
+          <a class="btn btn-solid" href="cfx.re/join/7g5p8b.re/join/7g5p8b" target="_blank" rel="noopener">Server beitreten</a>
+          <a class="btn btn-ghost" href="features.html">Team ansehen</a>
+        </div>
+      </div>
+
+      <div class="hero-credits">
+        <div class="stat">
+          <span class="label">Discord</span>
+          <span class="value">7.000+ Member</span>
+        </div>
+        <div class="divider"></div>
+        <div class="stat">
+          <span class="label">Serverart</span>
+          <span class="value">Roleplay</span>
+        </div>
+        <div class="divider"></div>
+        <div class="stat">
+          <span class="label">Gebiet</span>
+          <span class="value">Los Santos</span>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('error') === 'access_denied') {
+      alert("Zugriff verweigert: Du besitzt auf dem Discord-Server nicht die benötigte Team-Rolle für den Panel-Zugang.");
+      window.history.replaceState({}, document.title, window.location.pathname);
+    }
+  </script>
+
+
+
+</body></html>
